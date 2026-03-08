@@ -1,0 +1,501 @@
+/*
+====================================
+large Screen - Others
+====================================
+*/
+@media screen and (min-width: 1200px) and (max-width: 1399px) {
+
+.temp-wrapper .top-cap .cap-jackpot {
+	height: 53px;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	width: 25.2vw;
+}
+.plate-wrapper .single-col img {
+	height: 160px;
+}
+.plate-wrapper {
+    height: 70vh;
+}
+.plate-wrapper .single-col {
+    height: calc(70vh - 52px);
+}
+.footer-inner .total-bet-wp .total-bet-shape {
+	width: 158px;
+}
+.footer-inner .spin-spape {
+	width: 230px;
+	flex: 0 0 230px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .counter {
+	font-size: 26px;
+}
+.footer-inner h4 {
+	font-size: 27px;
+}
+.footer-inner .spin-spape span {
+	font-size: 37px;
+}
+
+.menu-button button {
+	left: 1.6vw;
+	top: 24px;
+	max-width: 104px;
+}
+.footer-inner .linex-count-wp .linex-box span {
+	font-size: 31px;
+}
+.footer-inner {
+	padding-inline: 39px;
+}
+
+
+
+
+}
+
+/*
+====================================
+Medium Screen - Others
+====================================
+*/
+@media screen and (min-width: 992px) and (max-width: 1199px) {
+.gap-x-40 {
+    row-gap: 50px;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	height: 42px;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	width: 24.2vw;
+}
+.temp-wrapper .top-cap .content {
+	top: 81%;
+}
+.plate-wrapper .single-col img {
+	height: 150px;
+}
+.plate-wrapper {
+	height: 70vh;
+}
+.plate-wrapper .single-col {
+	height: calc(70vh - 41px);
+}
+.plate-wrapper {
+	padding-left: 18px;
+	padding-right: 18px;
+}
+
+.footer-inner .total-bet-wp .total-bet-shape {
+	width: 180px;
+}
+.footer-inner .spin-spape {
+	width: 230px;
+	flex: 0 0 230px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .counter {
+	font-size: 30px;
+}
+.footer-inner h4 {
+	font-size: 27px;
+}
+.footer-inner .spin-spape span {
+	font-size: 37px;
+}
+
+.footer-inner {
+	flex-wrap: wrap;
+	padding-bottom: 15px;
+}
+body {	
+    overflow: auto;
+}
+.temp-wrapper {
+    overflow: auto;
+}
+.footer-inner {
+	height: auto;
+}
+.column-wrapper {
+	position: relative;
+	/*! z-index: 999; */
+}
+.linex-count-wp {
+	flex: 0 0 48%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: -90px;
+	margin-top: 80px;
+}
+.total-bet-wp {
+	flex: 0 0 48%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: -90px;
+	margin-top: 80px;
+}
+.total-bet-wp.balance-box {
+	margin: 0;
+	margin-top: -60px;
+}
+.total-bet-wp.your-win-box {
+	margin: 0;
+	margin-top: -60px;
+}
+
+.menu-button button {
+	left: 0.7vw;
+	top: 12px;
+	max-width: 104px;
+}
+
+/* modal box */
+.custom-modal {
+    transform: scale(.8);
+}
+/* animation */
+.modal-overlay.active .custom-modal {
+    transform: scale(0.9);
+}
+
+}
+
+/*
+====================================
+Small Screen - Tablate
+====================================
+*/
+@media screen and (min-width: 768px) and (max-width: 991px) {
+.gap-x-40 {
+    row-gap: 45px;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	height: 35px;
+}
+.temp-wrapper .top-cap .content {
+	top: 81%;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	width: 24.2vw;
+}
+.plate-wrapper .single-col img {
+	height: 120px;
+}
+
+.plate-wrapper {
+	height: 65vh;
+}
+.plate-wrapper .single-col {
+	height: calc(65vh - 41px);
+}
+.plate-wrapper {
+	padding-left: 18px;
+	padding-right: 18px;
+}
+
+.footer-inner .total-bet-wp .total-bet-shape {
+	width: 180px;
+}
+.footer-inner .spin-spape {
+	width: 200px;
+	flex: 0 0 200px;
+	height: 100px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .counter {
+	font-size: 24px;
+}
+.footer-inner h4 {
+	font-size: 24px;
+}
+.footer-inner .spin-spape span {
+	font-size: 30px;
+}
+.footer-inner .linex-count-wp .linex-box span {
+	font-size: 28px;
+}
+
+
+.footer-inner {
+	flex-wrap: wrap;
+	padding-bottom: 15px;
+}
+body {	
+    overflow: auto;
+}
+.temp-wrapper {
+    overflow: auto;
+}
+.footer-inner {
+	height: auto;
+}
+.column-wrapper {
+	position: relative;
+	z-index: 999;
+}
+.linex-count-wp {
+	flex: 0 0 48%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: -90px;
+	margin-top: 80px;
+}
+.total-bet-wp {
+	flex: 0 0 48%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: -90px;
+	margin-top: 80px;
+}
+.total-bet-wp.balance-box {
+	margin: 0;
+	margin-top: -60px;
+}
+.total-bet-wp.your-win-box {
+	margin: 0;
+	margin-top: -60px;
+}
+
+.menu-button button {
+	left: 0.4vw;
+	top: 8px;
+	max-width: 89px;
+}
+
+/* modal box */
+.custom-modal {
+    transform: scale(.7);
+}
+/* animation */
+.modal-overlay.active .custom-modal {
+    transform: scale(0.8);
+}
+
+}
+
+/*
+====================================
+Xtra Small Screen - Small Mobile
+====================================
+*/
+@media screen and (max-width: 767px) {
+.gap-x-40 {
+    row-gap: 38px;
+}
+.temp-wrapper {
+	background-position: center;
+	background-size: cover;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	height: 32px;
+}
+.temp-wrapper .top-cap .content {
+	top: 81%;
+}
+.temp-wrapper .top-cap .cap-jackpot {
+	width: 36.2vw;
+}
+.temp-wrapper .top-cap .content span {
+	font-size: 13px;
+	padding-right: 15px;
+}
+.temp-wrapper .top-cap .content h4 {
+	font-size: 13px;
+	padding-left: 15px;
+}
+
+.plate-wrapper .single-col img {
+	height: 90px;
+}
+.plate-wrapper {
+	height: 50vh;
+}
+.plate-wrapper .single-col {
+	height: calc(50vh - 22px);
+}
+.plate-wrapper {
+	padding-left: 10px;
+	padding-right: 10px;
+    gap: 5px;
+}
+.footer-inner .spin-spape span {
+	font-size: 26px;
+}
+
+.footer-inner .total-bet-wp .total-bet-shape {
+	width: 180px;
+	box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.footer-inner .spin-spape {
+	width: 160px;
+	flex: 0 0 58%;
+	height: 75px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .counter {
+	font-size: 22px;
+}
+.footer-inner h4 {
+	font-size: 20px;
+}
+.footer-inner .spin-spape span {
+	font-size: 25px;
+}
+.footer-inner .linex-count-wp .linex-box span {
+	font-size: 22px;
+	padding-top: 5px;
+}
+
+
+.footer-inner {
+	flex-wrap: wrap;
+	padding-bottom: 15px;
+}
+body {	
+    overflow: auto;
+}
+.temp-wrapper {
+    overflow: auto;
+}
+.footer-inner {
+	height: auto;
+}
+.column-wrapper {
+	position: relative;
+	/*! z-index: 99; */
+}
+.linex-count-wp {
+	flex: 0 0 40%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: -65px;
+}
+.total-bet-wp {
+	flex: 0 0 40%;
+	flex-direction: column;
+	align-items: center;
+	margin-bottom: -90px;
+	margin-top: 80px;
+}
+.total-bet-wp.balance-box {
+	margin: 0;
+	flex: 0 0 45%;
+	margin-top: 0;
+	display: flex;
+}
+.total-bet-wp.your-win-box {
+	margin: 0;
+	flex: 0 0 45%;
+	margin-top: 0;
+	display: flex;
+}
+.bg-shape {
+	height: 53px;
+}
+.footer-inner .linex-count-wp .linex-box {
+	width: 120px;
+	box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.footer-inner {
+	padding-inline: 20px;
+}
+.footer-inner h4 {
+	margin-top: 0;
+}
+.total-bet-wp {
+	margin-bottom: 18px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .minus img {
+	max-width: 12px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .plus {
+	margin-right: -20px;
+}
+.footer-inner .total-bet-wp .total-bet-shape .minus {
+
+	height: 63px;
+	width: 70px;
+	margin-left: -20px;
+}
+.footer-inner .circle-shate-box {
+	height: 90px;
+	width: 95px;
+	flex: 0 0 29%;
+	font-size: 17px;
+}
+
+.footer-inner .spin-spape {
+	margin-top: -33px;
+	margin-inline: -95px;
+}
+.footer-inner .circle-shate-box {
+	margin-top: -30px;
+}
+.footer-inner .total-bet-wp.your-win-box .total-bet-shape {
+	width: 158px;
+}
+.footer-inner .total-bet-wp.balance-box .total-bet-shape {
+	width: 158px;
+}
+
+.circle-shate-box {
+	flex: 0 0 22%;
+}
+
+.spin-spape {
+	flex: 0 0 50%;
+}
+
+.menu-button button {
+	left: -1.6vw;
+	top: 0px;
+	max-width: 72px;
+}
+
+/* modal box */
+.custom-modal {
+    transform: scale(.6);
+}
+/* animation */
+.modal-overlay.active .custom-modal {
+    transform: scale(0.7);
+}
+.modal-header img {
+	max-width: 240px;
+}
+.modal-close img {
+	max-width: 65px;
+}
+.st-md-modal-buttons a span {
+	font-size: 32px;
+}
+.actions-wrapper {
+	flex-direction: column;
+	min-width: 400px;
+	gap: 3px;
+}
+
+.actions-wrapper .single-action {
+	margin-left: -29%;
+}
+.st-md-modal-buttons {
+	padding-top: 30px;
+}
+.st-md-modal-buttons a:first-child {
+	margin-bottom: -45px;
+}
+
+
+
+
+}
+
+
+
+@media screen and (max-width: 575px) {
+
+
+}
